@@ -1,0 +1,14 @@
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\bin\Debug\net9.0\BrincarEx.exe
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\bin\Debug\net9.0\BrincarEx.deps.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\bin\Debug\net9.0\BrincarEx.runtimeconfig.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\bin\Debug\net9.0\BrincarEx.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\bin\Debug\net9.0\BrincarEx.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.AssemblyInfoInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.AssemblyInfo.cs
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.csproj.CoreCompileInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\refint\BrincarEx.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\BrincarEx.genruntimeconfig.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\BrincarEx\obj\Debug\net9.0\ref\BrincarEx.dll
